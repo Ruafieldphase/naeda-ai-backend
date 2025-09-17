@@ -1,0 +1,15 @@
+# GCP credentials
+gcp_key.json
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+
+# IDE settings
+.vscode/
+.idea/
